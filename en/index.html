@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oborot — iPhone resale tracker: profit, stock and cash</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A free app for people who buy and resell iPhones and other devices. Every deal and number in plain sight: stock, cash in play, profit on every phone. No sign-up, no ads, works offline.">
+<link rel="canonical" href="https://baocreatesco.github.io/oborot/en/">
+<link rel="alternate" hreflang="ru" href="https://baocreatesco.github.io/oborot/">
+<link rel="alternate" hreflang="en" href="https://baocreatesco.github.io/oborot/en/">
+<link rel="alternate" hreflang="x-default" href="https://baocreatesco.github.io/oborot/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://baocreatesco.github.io/oborot/en/">
+<meta property="og:site_name" content="Oborot">
+<meta property="og:title" content="Oborot — iPhone resale tracker">
+<meta property="og:description" content="Free: profit on every phone, stock and cash. No sign-up, no ads.">
+<meta property="og:image" content="https://baocreatesco.github.io/oborot/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Price tag “$0 · free” and the Overview and Stock screens">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F3F4F7">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/golos-text-latin-wght-normal-BS5oQT7X.woff2">
+<script>document.documentElement.className='js'+(matchMedia('(prefers-reduced-motion: reduce)').matches?' calm':window.WebGL2RenderingContext?' live':' flat')</script>
+<script>if(document.documentElement.classList.contains('live')){for(const[r,h,a]of [["modulepreload","../assets/phone-DgVcBG-b.js"]].concat([['preload',"../screens/en/overview-"+(Math.min(innerHeight*.66,620)*(devicePixelRatio||1)*.45>780?1206:804)+'.webp','image']])){const l=document.createElement('link');l.rel=r;l.href=h;if(a)l.as=a;document.head.appendChild(l)}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Oborot","alternateName":"Оборот","description":"A free app for people who buy and resell iPhones and other devices. Every deal and number in plain sight: stock, cash in play, profit on every phone. No sign-up, no ads, works offline.","url":"https://baocreatesco.github.io/oborot/en/","applicationCategory":"BusinessApplication","operatingSystem":"iOS, Android, Windows, macOS","inLanguage":["ru","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"softwareVersion":"1.16.0","installUrl":"https://xbaox.github.io/oborot/"}</script>
+<script type="application/json" id="site">{"lang":"en","root":"../","app":"https://xbaox.github.io/oborot/","label":"site-en","site":"https://baocreatesco.github.io/oborot/en/","changelog":"https://xbaox.github.io/oborot/changelog.json","money":{"sign":"$","before":true,"group":",","minus":"−"},"deal":{"buy":620,"repair":45,"sale":749,"profit":84,"days":6},"calc":{"first":{"sale":580,"fee":0,"costs":0,"target":50,"percent":20,"asking":500},"text":{"partSale":"sale {amount}","partFee":"fee {amount}","partCosts":"shipping and repair {amount}","partProfit":"profit {amount}","good":"Good deal: {profit}","low":"Thin: {profit}","loss":"Loss: {profit}","goodSub":"{amount} above your target","goodExact":"Exactly your target","lowSub":"{amount} below your target","lossSub":"{amount} over the maximum","tooLow":"No profit to be made with these numbers","askingHint":"Enter the seller’s price to see if it is worth it"}},"people":{"count":100,"goal":500},"share":{"title":"Oborot","text":"Oborot is a free app for reselling iPhones and other devices","copied":"Link copied","copyFailed":"Could not copy. The link: {url}"},"news":{"version":"Version {v}","count":{"one":"{n} update","few":"{n} updates","many":"{n} updates"},"groups":{"new":"New","improved":"Improved","fixed":"Fixed"},"months":["January","February","March","April","May","June","July","August","September","October","November","December"],"known":"1.16.0"},"inApp":"You are in an in-app browser. The app is added to the Home Screen from {browser}: open the link there."}</script>
+  <script type="module" crossorigin src="../assets/main-popelcsU.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-DTJ-cZsC.css">
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="under" aria-hidden="true"><svg class="turn-sign turn-sign-live" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round"><path data-arc="0" pathLength="1" d="M58.34 339.25 A470.00 470.00 0 0 1 838.09 173.51"/><path data-arc="1" pathLength="1" d="M941.66 660.75 A470.00 470.00 0 0 1 161.91 826.49"/></g><g fill="currentColor" stroke="currentColor" stroke-width="6" stroke-linejoin="round"><path data-head="0" d="M857.90 194.03 L838.18 149.13 L813.72 172.75 Z"/><path data-head="1" d="M142.10 805.97 L161.82 850.87 L186.28 827.25 Z"/></g></svg></div>
+<div class="gl-box" aria-hidden="true"><canvas class="gl" data-gl></canvas></div>
+<div class="over" aria-hidden="true">
+  <div class="free-tag free-tag-live" data-fx="free" aria-hidden="true"><div class="ft-swing"><i class="ft-string"></i><div class="ft-card"><i class="ft-hole"></i><b>$0</b><span>free</span></div></div></div>
+  <div class="kraft-tag" data-fx="kraft" aria-hidden="true"><div class="kt-swing"><i class="kt-thread"></i><div class="kt-card"><i class="kt-eyelet"></i><b>iPhone 17 Pro</b><span>256 GB</span><span>Cosmic Orange</span><i class="kt-rule"></i><strong>$749</strong></div></div></div>
+  <div class="cam-mark" data-fx="cam"><i></i><span>camera glass</span></div>
+</div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" data-top>
+  <a class="brand" href="#top" aria-label="Oborot — home" data-brand><svg class="mark" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><defs><clipPath id="hr"><rect width="1024" height="1024" rx="229.1"/></clipPath><linearGradient id="hb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2AA3FF"/><stop offset="1" stop-color="#0058E0"/></linearGradient><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="hp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E3EEFF"/></linearGradient></defs><g clip-path="url(#hr)"><rect width="1024" height="1024" fill="url(#hb)"/><rect width="1024" height="1024" fill="url(#hg)"/><g fill="none" stroke="#fff" stroke-width="60" stroke-linecap="round"><path d="M213.2 403.2A318 318 0 0 1 740.8 291.1"/><path d="M810.8 620.8A318 318 0 0 1 283.2 732.9"/></g><g fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round"><path d="M803.3 249.7L804.7 387.7L693.3 348.7Z"/><path d="M220.7 774.3L219.3 636.3L330.7 675.3Z"/></g><rect x="410" y="302" width="204" height="420" rx="52" fill="url(#hp)"/><rect x="434" y="326" width="88" height="88" rx="26" fill="#0058E0" fill-opacity=".14"/><circle cx="457" cy="349" r="15" fill="#0A3A8C"/><circle cx="457" cy="391" r="15" fill="#0A3A8C"/><circle cx="498" cy="370" r="15" fill="#0A3A8C"/></g></svg><span>Oborot</span></a>
+  <nav class="top-nav" aria-label="Sections"><a href="#deal">How it works</a><a href="#calc">Calculator</a><a href="#inside">What’s inside</a><a href="#hub">Hub</a><a href="#install">Install</a><a href="#faq">Questions</a></nav>
+  <a class="lang" href="../" hreflang="ru" lang="ru" data-lang aria-label="Русский">RU</a>
+  <a class="btn btn-s btn-primary" data-app href="https://xbaox.github.io/oborot/?s=site-en&amp;lang=en" rel="noopener">Open</a>
+</header>
+<main id="main">
+<section class="hero" id="top" data-hero>
+  <div class="hero-copy">
+    <h1><span class="l1">iPhone resale tracker</span> <span class="l2">profit, stock and cash</span></h1>
+    <p class="lead">Every deal and number in plain sight. You buy, fix and sell; Oborot works out the profit on every phone.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" data-app href="https://xbaox.github.io/oborot/?s=site-en&amp;lang=en" rel="noopener">Open Oborot</a>
+      <a class="btn btn-ghost" href="#video" data-play="app"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.2-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg><span>Watch the video</span><small>38 s</small></a>
+    </div>
+    <p class="note">No sign-up, no ads. Works offline.</p>
+    <p class="hero-people"><i></i>100 people already keep their books in it</p>
+  </div>
+  <div class="hero-stage">
+    <div class="slot" data-slot="hero"><img class="still" src="../render/hero-en.webp" alt="An iPhone 17 Pro showing the Overview screen of Oborot: profit for the month, capital, resellers’ stories" width="760" height="1040" fetchpriority="high" decoding="async"></div>
+    <div class="free-tag free-tag-still" aria-hidden="true"><div class="ft-swing"><i class="ft-string"></i><div class="ft-card"><i class="ft-hole"></i><b>$0</b><span>free</span></div></div></div>
+  </div>
+  <p class="hero-scroll" aria-hidden="true"><i></i>Scroll: the phone makes one full turn</p>
+</section>
+<section class="deal" id="deal" data-deal>
+  <div class="deal-track" data-track>
+    <div class="deal-stage" data-stage>
+      <div class="deal-copy">
+        <div class="deal-intro">
+          <h2><span class="l1">One deal</span> <span class="l2">one full turn</span></h2>
+          <p class="lead">Every phone goes round the same circle. Oborot follows it from the purchase to the profit.</p>
+        </div>
+        <ol class="steps" aria-label="The steps of a deal">
+<li class="step" data-step="0">
+        <div class="step-row"><h3>Purchase</h3><span class="step-val">$620</span></div>
+        <p>You enter what you paid. Model, storage and colour come from the catalogue.</p>
+      </li>
+<li class="step" data-step="1">
+        <div class="step-row"><h3>Repair</h3><span class="step-val">$45</span></div>
+        <p>Camera glass. The cost goes into the phone’s cost on its own.</p>
+      </li>
+<li class="step" data-step="2">
+        <div class="step-row"><h3>For sale</h3><span class="step-val">$749</span></div>
+        <p>The phone waits for a buyer. Oborot counts its days in stock and the expected profit.</p>
+      </li>
+<li class="step" data-step="3">
+        <div class="step-row"><h3>Sale</h3><span class="step-val">6 days</span></div>
+        <p>A buyer from a marketplace. You mark the sale and the deal is closed.</p>
+      </li>
+<li class="step" data-step="4">
+        <div class="step-row"><h3>Profit</h3><span class="step-val">+$84</span></div>
+        <p>Nothing to work out by hand. The same with every phone.</p>
+      </li>
+        </ol>
+        <p class="deal-done">The circle is closed: the profit is already on Overview.</p>
+      </div>
+      <div class="deal-phone">
+        <svg class="turn-sign turn-sign-still" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-linecap="round"><path data-arc="0" pathLength="1" d="M58.34 339.25 A470.00 470.00 0 0 1 838.09 173.51"/><path data-arc="1" pathLength="1" d="M941.66 660.75 A470.00 470.00 0 0 1 161.91 826.49"/></g><g fill="currentColor" stroke="currentColor" stroke-width="6" stroke-linejoin="round"><path data-head="0" d="M857.90 194.03 L838.18 149.13 L813.72 172.75 Z"/><path data-head="1" d="M142.10 805.97 L161.82 850.87 L186.28 827.25 Z"/></g></svg>
+        <div class="slot" data-slot="deal"><img class="still" src="../render/hero-en.webp" alt="" width="760" height="1040" loading="lazy" decoding="async"></div>
+      </div>
+      <div class="deal-print">
+        <div class="printer" data-printer>
+          <div class="printer-window"><div class="receipt" data-receipt role="img" aria-label="The receipt of the deal: purchase $620, repair $45, sale $749 in 6 days on a marketplace, profit +$84">
+  <svg class="r-teeth r-teeth-top" viewBox="0 0 314 7" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0.00 7 L6.04 0 L12.08 7 L18.12 0 L24.15 7 L30.19 0 L36.23 7 L42.27 0 L48.31 7 L54.35 0 L60.38 7 L66.42 0 L72.46 7 L78.50 0 L84.54 7 L90.58 0 L96.62 7 L102.65 0 L108.69 7 L114.73 0 L120.77 7 L126.81 0 L132.85 7 L138.88 0 L144.92 7 L150.96 0 L157.00 7 L163.04 0 L169.08 7 L175.12 0 L181.15 7 L187.19 0 L193.23 7 L199.27 0 L205.31 7 L211.35 0 L217.38 7 L223.42 0 L229.46 7 L235.50 0 L241.54 7 L247.58 0 L253.62 7 L259.65 0 L265.69 7 L271.73 0 L277.77 7 L283.81 0 L289.85 7 L295.88 0 L301.92 7 L307.96 0 L314.00 7 Z"/></svg>
+  <div class="r-paper">
+    <p class="r-head"><span>Sales receipt</span><span data-today></span></p>
+    <p class="r-model">iPhone 17 Pro</p>
+    <p class="r-sub">256 GB · Cosmic Orange</p>
+    <i class="r-rule"></i>
+    <p class="r-line" data-line="0"><span>Purchase</span><i></i><b>$620</b></p>
+    <p class="r-line" data-line="1"><span>Repair</span><i></i><b>$45</b></p>
+    <p class="r-line" data-line="2"><span>Sale</span><i></i><b>$749</b></p>
+    <p class="r-line" data-line="3"><span>Sold in</span><i></i><b>6 days</b></p>
+    <p class="r-line" data-line="4"><span>Sold via</span><i></i><b>Marketplace</b></p>
+    <i class="r-rule r-rule-2" data-line="5"></i>
+    <div class="r-total" data-line="6"><span>Profit</span><b data-profit>+$84</b></div>
+    <div class="r-foot" data-line="7"><svg class="r-bars" viewBox="0 0 118 26" aria-hidden="true" focusable="false"><rect x="0" width="2" height="26"/><rect x="3.5" width="2" height="26"/><rect x="7.5" width="2" height="26"/><rect x="11" width="2" height="26"/><rect x="15" width="1" height="26"/><rect x="19" width="2" height="26"/><rect x="24" width="2" height="26"/><rect x="29" width="2" height="26"/><rect x="32.5" width="1" height="26"/><rect x="35.5" width="1" height="26"/><rect x="37.5" width="3" height="26"/><rect x="42.5" width="1.5" height="26"/><rect x="45.5" width="1" height="26"/><rect x="49" width="3" height="26"/><rect x="53" width="1" height="26"/><rect x="55" width="1" height="26"/><rect x="58.5" width="3" height="26"/><rect x="64" width="3" height="26"/><rect x="68.5" width="1.5" height="26"/><rect x="72" width="1" height="26"/><rect x="74.5" width="1" height="26"/><rect x="77.5" width="1" height="26"/><rect x="80.5" width="1.5" height="26"/><rect x="84" width="2" height="26"/><rect x="88" width="1" height="26"/><rect x="91" width="1" height="26"/><rect x="93.5" width="3" height="26"/><rect x="98.5" width="2" height="26"/><rect x="102" width="1" height="26"/><rect x="104" width="1" height="26"/><rect x="106.5" width="2" height="26"/><rect x="112.5" width="2" height="26"/><rect x="116" width="2" height="26"/></svg><span class="r-stamp" data-stamp><svg class="stamp" viewBox="0 0 176 64" aria-hidden="true" focusable="false"><defs><filter id="ink-en" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="lo"/><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="18" result="hi"/><feColorMatrix in="hi" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3.2 0 0 0 2.45" result="hiA"/><feColorMatrix in="lo" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.3 0 0 0 0.2" result="loA"/><feComposite in="hiA" in2="loA" operator="arithmetic" k1="1" k2="0" k3="0" k4="0" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></defs><g filter="url(#ink-en)"><rect x="2.5" y="2.5" width="171" height="59" rx="9" fill="none" stroke="currentColor" stroke-width="4.5"/><rect x="9.5" y="9.5" width="157" height="45" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="88" y="45" text-anchor="middle" font-family="'Oswald Variable', Oswald, sans-serif" font-weight="700" font-size="36" letter-spacing="3.5" fill="currentColor">SOLD</text></g></svg></span></div>
+  </div>
+  <svg class="r-teeth r-teeth-bottom" viewBox="0 0 314 7" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0.00 7 L6.04 0 L12.08 7 L18.12 0 L24.15 7 L30.19 0 L36.23 7 L42.27 0 L48.31 7 L54.35 0 L60.38 7 L66.42 0 L72.46 7 L78.50 0 L84.54 7 L90.58 0 L96.62 7 L102.65 0 L108.69 7 L114.73 0 L120.77 7 L126.81 0 L132.85 7 L138.88 0 L144.92 7 L150.96 0 L157.00 7 L163.04 0 L169.08 7 L175.12 0 L181.15 7 L187.19 0 L193.23 7 L199.27 0 L205.31 7 L211.35 0 L217.38 7 L223.42 0 L229.46 7 L235.50 0 L241.54 7 L247.58 0 L253.62 7 L259.65 0 L265.69 7 L271.73 0 L277.77 7 L283.81 0 L289.85 7 L295.88 0 L301.92 7 L307.96 0 L314.00 7 Z"/></svg>
+</div></div>
+          <div class="printer-bar" aria-hidden="true"><i></i></div>
+        </div>
+      </div>
+      <div class="deal-dots" aria-hidden="true"><i data-dot="0"></i><i data-dot="1"></i><i data-dot="2"></i><i data-dot="3"></i><i data-dot="4"></i></div>
+    </div>
+  </div>
+</section>
+<section class="calc sheet" id="calc">
+  <div class="wrap calc-grid">
+    <div class="sec-head">
+      <h2><span class="l1">What to pay</span> <span class="l2">and still come out ahead</span></h2>
+      <p class="lead">The same Buyback calculator as in the app. Change the numbers and the maximum follows at once.</p>
+      <p class="calc-more">In the app the calculator remembers your marketplaces with their fees and suggests a price from your own sales.</p>
+      <a class="btn btn-primary" data-app href="https://xbaox.github.io/oborot/?s=site-en&amp;lang=en" rel="noopener">Open Oborot</a>
+    </div>
+    <form class="calc-card" data-calc novalidate aria-label="Buyback calculator">
+      <div class="calc-out" aria-live="polite" aria-atomic="true">
+        <span class="calc-lbl">Pay at most</span>
+        <output class="calc-max" data-max for="c-sale c-fee c-costs c-target"></output>
+        <p class="calc-parts" data-parts></p>
+      </div>
+      <div class="calc-fields">
+      <div class="field">
+        <label for="c-sale">Will sell for</label>
+        <div class="inp inp-before"><span class="unit">$</span><input id="c-sale" name="c-sale" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="done" value="580" maxlength="13"></div>
+      </div>
+      <div class="field">
+        <label for="c-fee">Marketplace fee</label>
+        <div class="inp"><input id="c-fee" name="c-fee" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" value="0" maxlength="5"><span class="unit">%</span></div>
+      </div>
+      <div class="field">
+        <label for="c-costs">Shipping and repair</label>
+        <div class="inp inp-before"><span class="unit">$</span><input id="c-costs" name="c-costs" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="done" value="0" maxlength="13"></div>
+      </div>
+      <div class="field field-two">
+        <label for="c-target">Target profit</label>
+        <div class="inp-row">
+          <div class="inp inp-before" data-target-box><span class="unit" data-target-unit>$</span><input id="c-target" name="c-target" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="done" value="50" maxlength="13"></div>
+          <div class="seg" role="radiogroup" aria-label="Target in money or percent">
+            <button type="button" role="radio" aria-checked="true" data-kind="amount">$</button>
+            <button type="button" role="radio" aria-checked="false" data-kind="markup" tabindex="-1">%</button>
+          </div>
+        </div>
+        <p class="hint" data-percent-hint hidden>a markup on what the phone will cost you</p>
+      </div>
+      </div>
+      <div class="calc-ask">
+        <div class="field">
+        <label for="c-ask">Asking</label>
+        <div class="inp inp-before"><span class="unit">$</span><input id="c-ask" name="c-ask" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="done" value="500" maxlength="13"></div>
+      </div>
+        <p class="verdict" data-verdict aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+</section>
+<section class="inside sheet" id="inside">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><span class="l1">Your books in order</span> <span class="l2">every number in sight</span></h2>
+      <p class="lead">What is in stock, how much is tied up, where the cash is and which phone earned the most.</p>
+    </div>
+  </div>
+  <div class="shots-box " data-shots>
+    <div class="shots" tabindex="0" role="group" aria-label="Stock, Phone card, Capital, Analytics">
+<figure class="shot"><img class="phone" src="../phones/en/stock-600.webp" srcset="../phones/en/stock-600.webp 600w, ../phones/en/stock-900.webp 900w" sizes="(min-width: 1000px) 250px, (min-width: 640px) 34vw, 62vw" alt="The Stock screen: a list of phones with statuses, prices and expected profit" width="300" height="616" loading="lazy" decoding="async"><figcaption><b>Stock</b><span>What you hold, its status and how many days it has been there. Stale phones stand out.</span></figcaption></figure>
+<figure class="shot"><img class="phone" src="../phones/en/device-600.webp" srcset="../phones/en/device-600.webp 600w, ../phones/en/device-900.webp 900w" sizes="(min-width: 1000px) 250px, (min-width: 640px) 34vw, 62vw" alt="The card of an iPhone 17 Pro: a 3D model, the status “In transit”, expected profit +$63" width="300" height="616" loading="lazy" decoding="async"><figcaption><b>Phone card</b><span>Purchase, repair, costs and expected profit. The whole story of one unit.</span></figcaption></figure>
+<figure class="shot"><img class="phone" src="../phones/en/capital-600.webp" srcset="../phones/en/capital-600.webp 600w, ../phones/en/capital-900.webp 900w" sizes="(min-width: 1000px) 250px, (min-width: 640px) 34vw, 62vw" alt="The Overview screen: capital $12,875, money and stock, stock value $3,322" width="300" height="616" loading="lazy" decoding="async"><figcaption><b>Capital</b><span>How much is in your accounts and how much is in stock. Debts and partners live here too.</span></figcaption></figure>
+<figure class="shot"><img class="phone" src="../phones/en/analytics-600.webp" srcset="../phones/en/analytics-600.webp 600w, ../phones/en/analytics-900.webp 900w" sizes="(min-width: 1000px) 250px, (min-width: 640px) 34vw, 62vw" alt="The Analytics screen: profit in December $296, bars by month, a summary" width="300" height="616" loading="lazy" decoding="async"><figcaption><b>Analytics</b><span>Profit by month, your best models and the average time to sell.</span></figcaption></figure>
+    </div>
+    <div class="shots-nav"><button type="button" class="round" data-prev aria-label="Previous screen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="round" data-next aria-label="Next screen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  </div>
+  <div class="wrap">
+    <h3 class="plist-title">And also</h3>
+    <dl class="plist"><div><dt>Parts</dt><dd>your own parts stock, repairs from it</dd></div><div><dt>Trade-in and returns</dt><dd>a swap or a buyer’s return</dd></div><div><dt>Batches</dt><dd>several units in one purchase</dd></div><div><dt>IMEI scanner</dt><dd>the barcode on the box or digits on a screen</dd></div><div><dt>Sale text</dt><dd>made from the phone’s card</dd></div><div><dt>Import from a spreadsheet</dt><dd>any AI reshapes your Excel sheet</dd></div><div><dt>Backup</dt><dd>all records with photos in one file</dd></div><div><dt>Sync</dt><dd>between your devices, no account</dd></div><div><dt>Not only iPhones</dt><dd>iPad, Mac, Watch, AirPods, Android and consoles</dd></div><div><dt>Hide amounts</dt><dd>for when others are looking</dd></div><div><dt>Currency and language</dt><dd>dollars or roubles, English or Russian</dd></div><div><dt>Dark theme</dt><dd>and a light one, as on your phone</dd></div></dl>
+  </div>
+</section>
+<section class="hub" id="hub" data-tone="dark">
+  <div class="wrap hub-top">
+    <div class="sec-head">
+      <h2><span class="l1">Resellers’ hub</span> <span class="l2">resellers see each other</span></h2>
+      <p class="lead">Reputation, competition and company. Until you turn something on you are not there: you decide what others see.</p>
+    </div>
+    <div class="pass-box">
+      <div class="pass" data-pass><img src="../screens/en/pass.webp" alt="A reseller card: nickname, city, days in Oborot, top by tenure, respects and the “One of the first 100” ticket" width="370" height="226" loading="lazy" decoding="async"><i class="pass-gloss"></i></div>
+    </div>
+  </div>
+  <div class="wrap"><ul class="hub-feats"><li><h3>Reseller card</h3><p>Days in Oborot, your place in the top by tenure, respects and badges for progress.</p></li><li><h3>Stories</h3><p>A sale, the day’s result, what is in stock. Made from your records, they live for 24 hours.</p></li><li><h3>Map and leaders</h3><p>A globe where cities with resellers glow, and the leaders of the month.</p></li><li><h3>Showcase</h3><p>Turn on “Show what I sell” and your phones with prices open by link in any browser.</p></li></ul></div>
+  <div class="shots-box shots-dark" data-shots>
+    <div class="shots" tabindex="0" role="group" aria-label="A sale story, Reseller card, Map and leaders, Badges">
+<figure class="shot"><img class="phone" src="../phones/en/story-600.webp" srcset="../phones/en/story-600.webp 600w, ../phones/en/story-900.webp 900w" sizes="(min-width: 1000px) 250px, (min-width: 640px) 34vw, 62vw" alt="A reseller’s story: a sold iPhone 15 Pro Max and a sales receipt stamped “Sold” with a profit of +$84" width="300" height="616" loading="lazy" decoding="async"><figcaption><b>A sale story</b></figcaption></figure>
+<figure class="shot"><img class="phone" src="../phones/en/person-600.webp" srcset="../phones/en/person-600.webp 600w, ../phones/en/person-900.webp 900w" sizes="(min-width: 1000px) 250px, (min-width: 640px) 34vw, 62vw" alt="The reseller card of Tim Pro: 264 days in Oborot, 128 respects, badges and phones for sale" width="300" height="616" loading="lazy" decoding="async"><figcaption><b>Reseller card</b></figcaption></figure>
+<figure class="shot"><img class="phone" src="../phones/en/map-600.webp" srcset="../phones/en/map-600.webp 600w, ../phones/en/map-900.webp 900w" sizes="(min-width: 1000px) 250px, (min-width: 640px) 34vw, 62vw" alt="The globe of “Map and leaders”: cities with resellers glow" width="300" height="616" loading="lazy" decoding="async"><figcaption><b>Map and leaders</b></figcaption></figure>
+<figure class="shot"><img class="phone" src="../phones/en/badges-600.webp" srcset="../phones/en/badges-600.webp 600w, ../phones/en/badges-900.webp 900w" sizes="(min-width: 1000px) 250px, (min-width: 640px) 34vw, 62vw" alt="The Badges screen: unique badges and badges for progress" width="300" height="616" loading="lazy" decoding="async"><figcaption><b>Badges</b></figcaption></figure>
+    </div>
+    <div class="shots-nav"><button type="button" class="round" data-prev aria-label="Previous screen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="round" data-next aria-label="Next screen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  </div>
+</section>
+<section class="video" id="video" data-tone="dark">
+  <div class="wrap video-grid">
+    <div class="sec-head"><h2><span class="l1">See it move</span> <span class="l2">two short videos</span></h2></div>
+    <div class="vids"><figure class="vid">
+      <div class="vid-box" data-video="app">
+        <video playsinline preload="none" width="720" height="1280" aria-label="Oborot in 38 seconds"><source src="../video/app-en.mp4" type="video/mp4"></video>
+        <img class="vid-poster" src="../video/app-en.jpg" alt="" width="720" height="1280" loading="lazy" decoding="async">
+        <button type="button" class="vid-play" aria-label="Watch: Oborot in 38 seconds"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.2-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg><span>0:38</span></button>
+      </div>
+      <figcaption><b>Oborot in 38 seconds</b><span>A purchase, a sale, profit and stock.</span></figcaption>
+    </figure>
+<figure class="vid">
+      <div class="vid-box" data-video="hub">
+        <video playsinline preload="none" width="720" height="1280" aria-label="Resellers’ hub"><source src="../video/hub-en.mp4" type="video/mp4"></video>
+        <img class="vid-poster" src="../video/hub-en.jpg" alt="" width="720" height="1280" loading="lazy" decoding="async">
+        <button type="button" class="vid-play" aria-label="Watch: Resellers’ hub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.2-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg><span>0:42</span></button>
+      </div>
+      <figcaption><b>Resellers’ hub</b><span>Stories, the reseller card, badges and the showcase.</span></figcaption>
+    </figure></div>
+  </div>
+</section>
+<section class="people sheet" id="people">
+  <div class="wrap people-grid">
+    <div class="sec-head">
+      <h2><span class="l1">Already 100 of us</span> <span class="l2">the goal is 500</span></h2>
+      <p class="lead">That many people keep their books in Oborot. From zero to a hundred in 79 days.</p>
+      <div class="share"><p>Know a reseller who could use it?</p><button type="button" class="btn btn-ghost" data-share>Share Oborot</button><span class="share-note" data-share-note role="status"></span></div>
+    </div>
+    <div class="growth">
+      <figure class="chart" data-chart>
+        <svg viewBox="0 -8 560 216" role="img" aria-label="A chart: the number of people in Oborot grew from 0 on 3 October to 100 on 21 December 2026" preserveAspectRatio="none">
+          <defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity=".2"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+          <path class="chart-area" d="M0 200C2.36 200 4.73 200 7.09 200C9.45 200 11.81 189 14.18 186C16.54 183 18.9 183 21.27 182C23.63 181 25.99 181.67 28.35 180C30.72 178.33 33.08 175.33 35.44 172C37.81 168.67 40.17 163 42.53 160C44.89 157 47.26 156 49.62 154C51.98 152 54.35 149.67 56.71 148C59.07 146.33 61.43 145.33 63.8 144C66.16 142.67 68.52 140 70.89 140C73.25 140 75.61 140 77.97 140C80.34 140 82.7 138.67 85.06 138C87.43 137.33 89.79 137 92.15 136C94.51 135 96.88 133 99.24 132C101.6 131 103.97 130.67 106.33 130C108.69 129.33 111.05 129 113.42 128C115.78 127 118.14 124 120.51 124C122.87 124 125.23 124 127.59 124C129.96 124 132.32 122 134.68 122C137.05 122 139.41 122 141.77 122C144.14 122 146.5 124 148.86 124C151.22 124 153.59 121 155.95 120C158.31 119 160.68 118 163.04 118C165.4 118 167.76 118 170.13 118C172.49 118 174.85 118 177.22 118C179.58 118 181.94 116 184.3 116C186.67 116 189.03 118 191.39 118C193.76 118 196.12 114 198.48 114C200.84 114 203.21 114 205.57 114C207.93 114 210.3 114 212.66 114C215.02 114 217.38 114 219.75 114C222.11 114 224.47 114 226.84 114C229.2 114 231.56 114 233.92 114C236.29 114 238.65 110 241.01 110C243.38 110 245.74 110 248.1 110C250.46 110 252.83 110 255.19 110C257.55 110 259.92 108.67 262.28 108C264.64 107.33 267 106.67 269.37 106C271.73 105.33 274.09 104.67 276.46 104C278.82 103.33 281.18 102 283.54 102C285.91 102 288.27 102 290.63 102C293 102 295.36 100 297.72 100C300.08 100 302.45 100 304.81 100C307.17 100 309.54 97 311.9 96C314.26 95 316.62 95 318.99 94C321.35 93 323.71 91.67 326.08 90C328.44 88.33 330.8 85.33 333.16 84C335.53 82.67 337.89 82 340.25 82C342.62 82 344.98 82 347.34 82C349.7 82 352.07 80 354.43 80C356.79 80 359.16 80 361.52 80C363.88 80 366.24 78.67 368.61 78C370.97 77.33 373.33 76.67 375.7 76C378.06 75.33 380.42 74.67 382.78 74C385.15 73.33 387.51 72 389.87 72C392.24 72 394.6 72 396.96 72C399.32 72 401.69 70.67 404.05 70C406.41 69.33 408.78 69 411.14 68C413.5 67 415.86 65 418.23 64C420.59 63 422.95 62.67 425.32 62C427.68 61.33 430.04 60.67 432.41 60C434.77 59.33 437.13 58 439.49 58C441.86 58 444.22 58 446.58 58C448.95 58 451.31 56.67 453.67 56C456.03 55.33 458.4 54.67 460.76 54C463.12 53.33 465.49 53 467.85 52C470.21 51 472.57 49 474.94 48C477.3 47 479.66 47.33 482.03 46C484.39 44.67 486.75 40 489.11 40C491.48 40 493.84 40 496.2 40C498.57 40 500.93 40 503.29 40C505.65 40 508.02 40 510.38 40C512.74 40 515.11 34 517.47 32C519.83 30 522.19 28 524.56 28C526.92 28 529.28 28 531.65 28C534.01 28 536.37 24 538.73 22C541.1 20 543.46 18 545.82 16C548.19 14 550.55 12.67 552.91 10C555.27 7.33 557.64 3.33 560 0L560 200L0 200Z" fill="url(#gr)"/>
+          <path class="chart-line" d="M0 200C2.36 200 4.73 200 7.09 200C9.45 200 11.81 189 14.18 186C16.54 183 18.9 183 21.27 182C23.63 181 25.99 181.67 28.35 180C30.72 178.33 33.08 175.33 35.44 172C37.81 168.67 40.17 163 42.53 160C44.89 157 47.26 156 49.62 154C51.98 152 54.35 149.67 56.71 148C59.07 146.33 61.43 145.33 63.8 144C66.16 142.67 68.52 140 70.89 140C73.25 140 75.61 140 77.97 140C80.34 140 82.7 138.67 85.06 138C87.43 137.33 89.79 137 92.15 136C94.51 135 96.88 133 99.24 132C101.6 131 103.97 130.67 106.33 130C108.69 129.33 111.05 129 113.42 128C115.78 127 118.14 124 120.51 124C122.87 124 125.23 124 127.59 124C129.96 124 132.32 122 134.68 122C137.05 122 139.41 122 141.77 122C144.14 122 146.5 124 148.86 124C151.22 124 153.59 121 155.95 120C158.31 119 160.68 118 163.04 118C165.4 118 167.76 118 170.13 118C172.49 118 174.85 118 177.22 118C179.58 118 181.94 116 184.3 116C186.67 116 189.03 118 191.39 118C193.76 118 196.12 114 198.48 114C200.84 114 203.21 114 205.57 114C207.93 114 210.3 114 212.66 114C215.02 114 217.38 114 219.75 114C222.11 114 224.47 114 226.84 114C229.2 114 231.56 114 233.92 114C236.29 114 238.65 110 241.01 110C243.38 110 245.74 110 248.1 110C250.46 110 252.83 110 255.19 110C257.55 110 259.92 108.67 262.28 108C264.64 107.33 267 106.67 269.37 106C271.73 105.33 274.09 104.67 276.46 104C278.82 103.33 281.18 102 283.54 102C285.91 102 288.27 102 290.63 102C293 102 295.36 100 297.72 100C300.08 100 302.45 100 304.81 100C307.17 100 309.54 97 311.9 96C314.26 95 316.62 95 318.99 94C321.35 93 323.71 91.67 326.08 90C328.44 88.33 330.8 85.33 333.16 84C335.53 82.67 337.89 82 340.25 82C342.62 82 344.98 82 347.34 82C349.7 82 352.07 80 354.43 80C356.79 80 359.16 80 361.52 80C363.88 80 366.24 78.67 368.61 78C370.97 77.33 373.33 76.67 375.7 76C378.06 75.33 380.42 74.67 382.78 74C385.15 73.33 387.51 72 389.87 72C392.24 72 394.6 72 396.96 72C399.32 72 401.69 70.67 404.05 70C406.41 69.33 408.78 69 411.14 68C413.5 67 415.86 65 418.23 64C420.59 63 422.95 62.67 425.32 62C427.68 61.33 430.04 60.67 432.41 60C434.77 59.33 437.13 58 439.49 58C441.86 58 444.22 58 446.58 58C448.95 58 451.31 56.67 453.67 56C456.03 55.33 458.4 54.67 460.76 54C463.12 53.33 465.49 53 467.85 52C470.21 51 472.57 49 474.94 48C477.3 47 479.66 47.33 482.03 46C484.39 44.67 486.75 40 489.11 40C491.48 40 493.84 40 496.2 40C498.57 40 500.93 40 503.29 40C505.65 40 508.02 40 510.38 40C512.74 40 515.11 34 517.47 32C519.83 30 522.19 28 524.56 28C526.92 28 529.28 28 531.65 28C534.01 28 536.37 24 538.73 22C541.1 20 543.46 18 545.82 16C548.19 14 550.55 12.67 552.91 10C555.27 7.33 557.64 3.33 560 0" pathLength="1" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <b class="chart-now">100</b>
+        <figcaption class="chart-axis"><span style="left:0.00%" class="is-first">Oct 3</span><span style="left:36.71%">Nov 1</span><span style="left:74.68%">Dec 1</span><span style="left:100.00%" class="is-last">Dec 21</span></figcaption>
+      </figure>
+      <ol class="marks"><li class="mark-item is-done"><img src="../art/first100-en.svg" alt="" width="120" height="120" loading="lazy" decoding="async"><div><b>The first hundred</b><span>gathered on 21 December</span></div></li><li class="mark-item is-next"><img src="../art/first300-en.svg" alt="" width="120" height="120" loading="lazy" decoding="async"><div><b>The first 300</b><span>a ticket for everyone who starts before three hundred</span></div></li><li class="mark-item is-far"><img src="../art/first500-en.svg" alt="" width="120" height="120" loading="lazy" decoding="async"><div><b>The first 500</b><span>the next ticket and our goal</span></div></li></ol>
+    </div>
+  </div>
+</section>
+<section class="words sheet" id="words">
+  <div class="wrap">
+    <div class="sec-head"><h2><span class="l1">What people write</span> <span class="l2">from direct messages to the author</span></h2></div>
+    <ul class="bubbles"><li style="--i:0">A really solid app, well done to the developer — just right for beginner resellers, and handy for pros to keep their books too</li><li style="--i:1">I have wanted something like this for a long time</li><li style="--i:2">And here someone went and built it</li><li style="--i:3">The app is very convenient</li><li style="--i:4">I’m going to bring people to your Oborot now.</li><li style="--i:5">Really convenient</li><li style="--i:6">You really went all in on this</li><li style="--i:7">I like the idea way too much</li><li style="--i:8">Cool project</li></ul>
+    <p class="words-note">Real messages, translated from Russian, names removed.</p>
+  </div>
+</section>
+<section class="install sheet" id="install">
+  <div class="wrap install-grid">
+    <div class="sec-head">
+      <h2><span class="l1">Install in a minute</span> <span class="l2">like a regular app</span></h2>
+      <p class="lead">Oborot opens full screen, with no address bar, and works offline. No app store needed.</p>
+      <a class="btn btn-primary" data-app href="https://xbaox.github.io/oborot/?s=site-en&amp;lang=en" rel="noopener">Open Oborot</a>
+      <p class="inapp" data-inapp hidden></p>
+    </div>
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist" aria-label="Device"><button type="button" role="tab" id="tab-ios" aria-controls="panel-ios" aria-selected="true"  data-tab="ios">iPhone and iPad</button><button type="button" role="tab" id="tab-android" aria-controls="panel-android" aria-selected="false" tabindex="-1" data-tab="android">Android</button><button type="button" role="tab" id="tab-desktop" aria-controls="panel-desktop" aria-selected="false" tabindex="-1" data-tab="desktop">Computer</button></div>
+      <div class="panel" role="tabpanel" id="panel-ios" aria-labelledby="tab-ios" data-panel="ios">
+        <ol class="isteps"><li>Open Oborot in Safari</li><li>Tap “Share” and choose “Add to Home Screen”</li><li>Tap “Add”: the icon appears on the Home Screen</li></ol>
+        <p class="inote">Oborot itself shows the exact steps for your version of iOS.</p>
+      </div>
+<div class="panel" role="tabpanel" id="panel-android" aria-labelledby="tab-android" data-panel="android" hidden>
+        <ol class="isteps"><li>Open Oborot in Chrome</li><li>Tap “Install” in the app or in the browser’s menu</li><li>The icon appears on your home screen</li></ol>
+        <p class="inote">No button? In the browser’s menu choose “Install app” or “Add to Home screen”.</p>
+      </div>
+<div class="panel" role="tabpanel" id="panel-desktop" aria-labelledby="tab-desktop" data-panel="desktop" hidden>
+        <ol class="isteps"><li>Open Oborot in your browser</li><li>In the browser’s menu choose “Install app”</li><li>In Safari on a Mac: “File” → “Add to Dock”</li></ol>
+        <p class="inote">On a big screen the stock opens as a table, and sync keeps your phone and computer on the same books.</p><div class="qr-box"><svg class="qr" role="img" aria-label="A QR code with the link to Oborot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 350"><rect fill="white" width="350" height="350"/><path fill="black" d="M10,10h10v10h-10zM20,10h10v10h-10zM30,10h10v10h-10zM40,10h10v10h-10zM50,10h10v10h-10zM60,10h10v10h-10zM70,10h10v10h-10zM150,10h10v10h-10zM170,10h10v10h-10zM190,10h10v10h-10zM200,10h10v10h-10zM210,10h10v10h-10zM240,10h10v10h-10zM250,10h10v10h-10zM270,10h10v10h-10zM280,10h10v10h-10zM290,10h10v10h-10zM300,10h10v10h-10zM310,10h10v10h-10zM320,10h10v10h-10zM330,10h10v10h-10zM10,20h10v10h-10zM70,20h10v10h-10zM100,20h10v10h-10zM110,20h10v10h-10zM120,20h10v10h-10zM160,20h10v10h-10zM170,20h10v10h-10zM190,20h10v10h-10zM230,20h10v10h-10zM250,20h10v10h-10zM270,20h10v10h-10zM330,20h10v10h-10zM10,30h10v10h-10zM30,30h10v10h-10zM40,30h10v10h-10zM50,30h10v10h-10zM70,30h10v10h-10zM90,30h10v10h-10zM110,30h10v10h-10zM150,30h10v10h-10zM170,30h10v10h-10zM200,30h10v10h-10zM210,30h10v10h-10zM220,30h10v10h-10zM250,30h10v10h-10zM270,30h10v10h-10zM290,30h10v10h-10zM300,30h10v10h-10zM310,30h10v10h-10zM330,30h10v10h-10zM10,40h10v10h-10zM30,40h10v10h-10zM40,40h10v10h-10zM50,40h10v10h-10zM70,40h10v10h-10zM90,40h10v10h-10zM110,40h10v10h-10zM130,40h10v10h-10zM190,40h10v10h-10zM200,40h10v10h-10zM230,40h10v10h-10zM240,40h10v10h-10zM250,40h10v10h-10zM270,40h10v10h-10zM290,40h10v10h-10zM300,40h10v10h-10zM310,40h10v10h-10zM330,40h10v10h-10zM10,50h10v10h-10zM30,50h10v10h-10zM40,50h10v10h-10zM50,50h10v10h-10zM70,50h10v10h-10zM90,50h10v10h-10zM100,50h10v10h-10zM150,50h10v10h-10zM160,50h10v10h-10zM170,50h10v10h-10zM180,50h10v10h-10zM210,50h10v10h-10zM240,50h10v10h-10zM270,50h10v10h-10zM290,50h10v10h-10zM300,50h10v10h-10zM310,50h10v10h-10zM330,50h10v10h-10zM10,60h10v10h-10zM70,60h10v10h-10zM90,60h10v10h-10zM100,60h10v10h-10zM110,60h10v10h-10zM150,60h10v10h-10zM190,60h10v10h-10zM200,60h10v10h-10zM230,60h10v10h-10zM270,60h10v10h-10zM330,60h10v10h-10zM10,70h10v10h-10zM20,70h10v10h-10zM30,70h10v10h-10zM40,70h10v10h-10zM50,70h10v10h-10zM60,70h10v10h-10zM70,70h10v10h-10zM90,70h10v10h-10zM110,70h10v10h-10zM130,70h10v10h-10zM150,70h10v10h-10zM170,70h10v10h-10zM190,70h10v10h-10zM210,70h10v10h-10zM230,70h10v10h-10zM250,70h10v10h-10zM270,70h10v10h-10zM280,70h10v10h-10zM290,70h10v10h-10zM300,70h10v10h-10zM310,70h10v10h-10zM320,70h10v10h-10zM330,70h10v10h-10zM90,80h10v10h-10zM100,80h10v10h-10zM110,80h10v10h-10zM120,80h10v10h-10zM130,80h10v10h-10zM170,80h10v10h-10zM200,80h10v10h-10zM210,80h10v10h-10zM220,80h10v10h-10zM250,80h10v10h-10zM10,90h10v10h-10zM30,90h10v10h-10zM40,90h10v10h-10zM50,90h10v10h-10zM60,90h10v10h-10zM70,90h10v10h-10zM100,90h10v10h-10zM120,90h10v10h-10zM130,90h10v10h-10zM140,90h10v10h-10zM180,90h10v10h-10zM200,90h10v10h-10zM230,90h10v10h-10zM270,90h10v10h-10zM280,90h10v10h-10zM290,90h10v10h-10zM300,90h10v10h-10zM310,90h10v10h-10zM10,100h10v10h-10zM40,100h10v10h-10zM50,100h10v10h-10zM80,100h10v10h-10zM90,100h10v10h-10zM100,100h10v10h-10zM130,100h10v10h-10zM140,100h10v10h-10zM170,100h10v10h-10zM180,100h10v10h-10zM190,100h10v10h-10zM200,100h10v10h-10zM220,100h10v10h-10zM240,100h10v10h-10zM270,100h10v10h-10zM280,100h10v10h-10zM300,100h10v10h-10zM310,100h10v10h-10zM320,100h10v10h-10zM330,100h10v10h-10zM10,110h10v10h-10zM40,110h10v10h-10zM70,110h10v10h-10zM100,110h10v10h-10zM140,110h10v10h-10zM150,110h10v10h-10zM160,110h10v10h-10zM180,110h10v10h-10zM230,110h10v10h-10zM260,110h10v10h-10zM270,110h10v10h-10zM290,110h10v10h-10zM310,110h10v10h-10zM40,120h10v10h-10zM110,120h10v10h-10zM140,120h10v10h-10zM180,120h10v10h-10zM190,120h10v10h-10zM200,120h10v10h-10zM220,120h10v10h-10zM230,120h10v10h-10zM240,120h10v10h-10zM260,120h10v10h-10zM290,120h10v10h-10zM300,120h10v10h-10zM310,120h10v10h-10zM320,120h10v10h-10zM330,120h10v10h-10zM10,130h10v10h-10zM20,130h10v10h-10zM40,130h10v10h-10zM70,130h10v10h-10zM90,130h10v10h-10zM100,130h10v10h-10zM120,130h10v10h-10zM150,130h10v10h-10zM160,130h10v10h-10zM170,130h10v10h-10zM210,130h10v10h-10zM240,130h10v10h-10zM250,130h10v10h-10zM260,130h10v10h-10zM280,130h10v10h-10zM290,130h10v10h-10zM300,130h10v10h-10zM40,140h10v10h-10zM100,140h10v10h-10zM120,140h10v10h-10zM140,140h10v10h-10zM160,140h10v10h-10zM180,140h10v10h-10zM190,140h10v10h-10zM220,140h10v10h-10zM230,140h10v10h-10zM240,140h10v10h-10zM270,140h10v10h-10zM280,140h10v10h-10zM300,140h10v10h-10zM320,140h10v10h-10zM330,140h10v10h-10zM20,150h10v10h-10zM70,150h10v10h-10zM100,150h10v10h-10zM110,150h10v10h-10zM120,150h10v10h-10zM130,150h10v10h-10zM150,150h10v10h-10zM160,150h10v10h-10zM170,150h10v10h-10zM180,150h10v10h-10zM210,150h10v10h-10zM230,150h10v10h-10zM250,150h10v10h-10zM260,150h10v10h-10zM270,150h10v10h-10zM300,150h10v10h-10zM310,150h10v10h-10zM320,150h10v10h-10zM10,160h10v10h-10zM40,160h10v10h-10zM80,160h10v10h-10zM90,160h10v10h-10zM120,160h10v10h-10zM160,160h10v10h-10zM220,160h10v10h-10zM230,160h10v10h-10zM260,160h10v10h-10zM270,160h10v10h-10zM300,160h10v10h-10zM310,160h10v10h-10zM10,170h10v10h-10zM40,170h10v10h-10zM70,170h10v10h-10zM90,170h10v10h-10zM100,170h10v10h-10zM110,170h10v10h-10zM130,170h10v10h-10zM160,170h10v10h-10zM170,170h10v10h-10zM180,170h10v10h-10zM190,170h10v10h-10zM230,170h10v10h-10zM240,170h10v10h-10zM250,170h10v10h-10zM260,170h10v10h-10zM280,170h10v10h-10zM290,170h10v10h-10zM300,170h10v10h-10zM330,170h10v10h-10zM10,180h10v10h-10zM30,180h10v10h-10zM100,180h10v10h-10zM110,180h10v10h-10zM120,180h10v10h-10zM130,180h10v10h-10zM140,180h10v10h-10zM170,180h10v10h-10zM190,180h10v10h-10zM200,180h10v10h-10zM210,180h10v10h-10zM240,180h10v10h-10zM260,180h10v10h-10zM270,180h10v10h-10zM280,180h10v10h-10zM300,180h10v10h-10zM310,180h10v10h-10zM320,180h10v10h-10zM330,180h10v10h-10zM30,190h10v10h-10zM40,190h10v10h-10zM70,190h10v10h-10zM110,190h10v10h-10zM150,190h10v10h-10zM160,190h10v10h-10zM170,190h10v10h-10zM190,190h10v10h-10zM210,190h10v10h-10zM220,190h10v10h-10zM230,190h10v10h-10zM260,190h10v10h-10zM280,190h10v10h-10zM290,190h10v10h-10zM310,190h10v10h-10zM320,190h10v10h-10zM20,200h10v10h-10zM30,200h10v10h-10zM50,200h10v10h-10zM60,200h10v10h-10zM110,200h10v10h-10zM120,200h10v10h-10zM150,200h10v10h-10zM170,200h10v10h-10zM210,200h10v10h-10zM220,200h10v10h-10zM230,200h10v10h-10zM250,200h10v10h-10zM260,200h10v10h-10zM280,200h10v10h-10zM290,200h10v10h-10zM300,200h10v10h-10zM310,200h10v10h-10zM320,200h10v10h-10zM330,200h10v10h-10zM10,210h10v10h-10zM20,210h10v10h-10zM40,210h10v10h-10zM70,210h10v10h-10zM90,210h10v10h-10zM100,210h10v10h-10zM130,210h10v10h-10zM190,210h10v10h-10zM230,210h10v10h-10zM250,210h10v10h-10zM260,210h10v10h-10zM280,210h10v10h-10zM290,210h10v10h-10zM300,210h10v10h-10zM320,210h10v10h-10zM330,210h10v10h-10zM10,220h10v10h-10zM20,220h10v10h-10zM40,220h10v10h-10zM80,220h10v10h-10zM100,220h10v10h-10zM110,220h10v10h-10zM120,220h10v10h-10zM140,220h10v10h-10zM150,220h10v10h-10zM160,220h10v10h-10zM170,220h10v10h-10zM180,220h10v10h-10zM210,220h10v10h-10zM240,220h10v10h-10zM270,220h10v10h-10zM310,220h10v10h-10zM330,220h10v10h-10zM10,230h10v10h-10zM30,230h10v10h-10zM60,230h10v10h-10zM70,230h10v10h-10zM80,230h10v10h-10zM90,230h10v10h-10zM100,230h10v10h-10zM110,230h10v10h-10zM130,230h10v10h-10zM140,230h10v10h-10zM180,230h10v10h-10zM200,230h10v10h-10zM220,230h10v10h-10zM250,230h10v10h-10zM270,230h10v10h-10zM280,230h10v10h-10zM300,230h10v10h-10zM320,230h10v10h-10zM10,240h10v10h-10zM40,240h10v10h-10zM60,240h10v10h-10zM80,240h10v10h-10zM90,240h10v10h-10zM100,240h10v10h-10zM120,240h10v10h-10zM140,240h10v10h-10zM170,240h10v10h-10zM200,240h10v10h-10zM210,240h10v10h-10zM220,240h10v10h-10zM230,240h10v10h-10zM240,240h10v10h-10zM300,240h10v10h-10zM310,240h10v10h-10zM320,240h10v10h-10zM10,250h10v10h-10zM40,250h10v10h-10zM50,250h10v10h-10zM60,250h10v10h-10zM70,250h10v10h-10zM80,250h10v10h-10zM90,250h10v10h-10zM110,250h10v10h-10zM120,250h10v10h-10zM130,250h10v10h-10zM180,250h10v10h-10zM200,250h10v10h-10zM210,250h10v10h-10zM230,250h10v10h-10zM250,250h10v10h-10zM260,250h10v10h-10zM270,250h10v10h-10zM280,250h10v10h-10zM290,250h10v10h-10zM90,260h10v10h-10zM110,260h10v10h-10zM130,260h10v10h-10zM140,260h10v10h-10zM150,260h10v10h-10zM170,260h10v10h-10zM180,260h10v10h-10zM190,260h10v10h-10zM200,260h10v10h-10zM210,260h10v10h-10zM220,260h10v10h-10zM230,260h10v10h-10zM250,260h10v10h-10zM290,260h10v10h-10zM310,260h10v10h-10zM320,260h10v10h-10zM330,260h10v10h-10zM10,270h10v10h-10zM20,270h10v10h-10zM30,270h10v10h-10zM40,270h10v10h-10zM50,270h10v10h-10zM60,270h10v10h-10zM70,270h10v10h-10zM140,270h10v10h-10zM160,270h10v10h-10zM180,270h10v10h-10zM220,270h10v10h-10zM230,270h10v10h-10zM240,270h10v10h-10zM250,270h10v10h-10zM270,270h10v10h-10zM290,270h10v10h-10zM310,270h10v10h-10zM10,280h10v10h-10zM70,280h10v10h-10zM90,280h10v10h-10zM100,280h10v10h-10zM130,280h10v10h-10zM140,280h10v10h-10zM150,280h10v10h-10zM180,280h10v10h-10zM190,280h10v10h-10zM220,280h10v10h-10zM230,280h10v10h-10zM240,280h10v10h-10zM250,280h10v10h-10zM290,280h10v10h-10zM300,280h10v10h-10zM310,280h10v10h-10zM320,280h10v10h-10zM330,280h10v10h-10zM10,290h10v10h-10zM30,290h10v10h-10zM40,290h10v10h-10zM50,290h10v10h-10zM70,290h10v10h-10zM90,290h10v10h-10zM110,290h10v10h-10zM130,290h10v10h-10zM150,290h10v10h-10zM160,290h10v10h-10zM170,290h10v10h-10zM200,290h10v10h-10zM230,290h10v10h-10zM250,290h10v10h-10zM260,290h10v10h-10zM270,290h10v10h-10zM280,290h10v10h-10zM290,290h10v10h-10zM300,290h10v10h-10zM320,290h10v10h-10zM330,290h10v10h-10zM10,300h10v10h-10zM30,300h10v10h-10zM40,300h10v10h-10zM50,300h10v10h-10zM70,300h10v10h-10zM90,300h10v10h-10zM100,300h10v10h-10zM110,300h10v10h-10zM120,300h10v10h-10zM130,300h10v10h-10zM140,300h10v10h-10zM150,300h10v10h-10zM160,300h10v10h-10zM180,300h10v10h-10zM190,300h10v10h-10zM220,300h10v10h-10zM260,300h10v10h-10zM290,300h10v10h-10zM320,300h10v10h-10zM330,300h10v10h-10zM10,310h10v10h-10zM30,310h10v10h-10zM40,310h10v10h-10zM50,310h10v10h-10zM70,310h10v10h-10zM90,310h10v10h-10zM120,310h10v10h-10zM130,310h10v10h-10zM150,310h10v10h-10zM160,310h10v10h-10zM170,310h10v10h-10zM180,310h10v10h-10zM220,310h10v10h-10zM230,310h10v10h-10zM250,310h10v10h-10zM270,310h10v10h-10zM280,310h10v10h-10zM300,310h10v10h-10zM310,310h10v10h-10zM10,320h10v10h-10zM70,320h10v10h-10zM100,320h10v10h-10zM110,320h10v10h-10zM120,320h10v10h-10zM160,320h10v10h-10zM200,320h10v10h-10zM210,320h10v10h-10zM220,320h10v10h-10zM260,320h10v10h-10zM270,320h10v10h-10zM290,320h10v10h-10zM300,320h10v10h-10zM310,320h10v10h-10zM10,330h10v10h-10zM20,330h10v10h-10zM30,330h10v10h-10zM40,330h10v10h-10zM50,330h10v10h-10zM60,330h10v10h-10zM70,330h10v10h-10zM90,330h10v10h-10zM120,330h10v10h-10zM160,330h10v10h-10zM180,330h10v10h-10zM200,330h10v10h-10zM230,330h10v10h-10zM250,330h10v10h-10zM270,330h10v10h-10zM280,330h10v10h-10zM300,330h10v10h-10zM320,330h10v10h-10z"/></svg><div><b>Open on your phone</b><span>Point the camera at the code.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="faq sheet" id="faq">
+  <div class="wrap faq-grid">
+    <div class="sec-head"><h2><span class="l1">Questions</span> <span class="l2">short answers</span></h2></div>
+    <div class="qas"><details class="qa" open><summary><span>Is it really free?</span><i aria-hidden="true"></i></summary><div class="qa-body"><p>Yes. No ads and no sign-up: you open it and keep your books.</p></div></details>
+<details class="qa"><summary><span>Where is my data kept?</span><i aria-hidden="true"></i></summary><div class="qa-body"><p>On your device. Sync between your own devices is optional, and the data is encrypted before it leaves: the server sees only ciphertext. In the hub others see only what you turn on. Once a day the app checks in anonymously with the author, with no amounts, models or IMEIs; you can turn that off in Settings.</p></div></details>
+<details class="qa"><summary><span>Do I need the internet?</span><i aria-hidden="true"></i></summary><div class="qa-body"><p>No. After the first visit Oborot works offline. The internet is only needed for sync and the hub.</p></div></details>
+<details class="qa"><summary><span>Why is it not in the App Store?</span><i aria-hidden="true"></i></summary><div class="qa-body"><p>Oborot is a web app: it installs from the browser in a minute and updates itself. On iPhone, Android and a computer it is the same app.</p></div></details>
+<details class="qa"><summary><span>Is it only for iPhones?</span><i aria-hidden="true"></i></summary><div class="qa-body"><p>No. The catalogue has iPad, Mac, Apple Watch and AirPods, Android phones and game consoles. Models, storage and colours are built in.</p></div></details>
+<details class="qa"><summary><span>What if I change my phone?</span><i aria-hidden="true"></i></summary><div class="qa-body"><p>Your books move with you: a backup in one file with the photos, or sync by QR code, with no account or password.</p></div></details>
+<details class="qa"><summary><span>My records are in a spreadsheet. Can I move them?</span><i aria-hidden="true"></i></summary><div class="qa-body"><p>Yes. “Import from a spreadsheet”: any AI reshapes your Excel sheet for Oborot, and you paste the answer.</p></div></details>
+<details class="qa"><summary><span>Who makes it?</span><i aria-hidden="true"></i></summary><div class="qa-body"><p>The author is Bao, with the Bao Apps group on Telegram. Much of the app came from users’ requests: write if something is missing.</p></div></details></div>
+  </div>
+</section>
+</main>
+<div class="tail" data-tail>
+<div class="tail-pin">
+<section class="news sheet" id="news" aria-labelledby="news-h">
+  <div class="wrap news-grid">
+    <div class="sec-head">
+      <h2 id="news-h"><span class="l1">What’s new</span> <span class="l2" data-news-count>77 updates</span></h2>
+      <p class="lead">That many have shipped since September 2026.</p>
+      <a class="tlink" href="https://t.me/baocreatesapps" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.7 4.3 3.9 10.8c-.9.36-.88 1.64.03 1.96l4.1 1.44 1.6 4.86c.2.6.96.78 1.4.33l2.3-2.33 4.05 2.97c.6.44 1.45.1 1.6-.62l2.6-13.6c.17-.9-.7-1.62-1.55-1.3zM9.2 13.7l8-5.1-6.3 6.3-.3 2.7z" fill="currentColor"/></svg><span>News and plans are in the Bao Apps group</span></a>
+    </div>
+    <div class="rels" data-news><details class="rel" open><summary><b>Version 1.16.0</b><time datetime="2026-12-21">December 21, 2026</time><i aria-hidden="true"></i></summary><div class="rel-body"><h4>New</h4><ul><li>Resellers’ hub: resellers’ stories on “Overview” — a sale, the day’s result, what is in stock and the month’s recap. They are made from your records and live for 24 hours. Tap to react, hold to choose</li><li>Reseller card: days in Oborot, top by tenure, a “Respect” once a day, badges for progress and unique ones — from “Big deal” and “No loss” to “Million month” and “Mentor”</li><li>A showcase by link: turn on “Show what I sell” — your phones with prices open in any browser</li></ul><h4>Improved</h4><ul><li>Parts: “Delete part” — even if it already went into repairs or sales, and “Write off the rest” for a started lot. Repairs and sales stay as they were</li><li>Anonymous statistics: the daily check-in now also sends the currency, how many devices were added and sold and which screens were opened. No amounts, models, IMEI or texts; turn it off in Settings</li></ul></div></details>
+<details class="rel"><summary><b>Version 1.15.1</b><time datetime="2026-12-14">December 14, 2026</time><i aria-hidden="true"></i></summary><div class="rel-body"><h4>Fixed</h4><ul><li>The map and “Leaders”: turn everything off in “Profile” and you are gone from there, even if the network dropped during the first upload, and even if you closed the app right away</li><li>A sheet no longer closes when you tap the screen while it is sliding up</li></ul></div></details>
+<details class="rel"><summary><b>Version 1.15.0</b><time datetime="2026-12-14">December 14, 2026</time><i aria-hidden="true"></i></summary><div class="rel-body"><h4>New</h4><ul><li>A New Year gift: “Your 2026” — the recap of the year on “Overview”, with a picture to share. And on the 1st of every month — the recap of the month. Recaps, stories and “Leaders” have a new look, with smooth transitions</li><li>“Sell a part” on the phone’s card: sold its display or housing — the card shows how much is left to earn back, and the result of the deal. Requested by a user</li><li>“The Oborot map” and “Leaders”: appear on the map and in the list — with a photo and your links. The globe is alive: day and night by the real sun, city lights, a glow where resellers are. You choose what others see (nothing by default)</li><li>“Winter”: snow and a garland on the buttons, falling snow. Turn it on in “A New Year gift” or in “Settings” → “Seasonal look”</li><li>iPhones for your avatar: 16 models from Oborot’s own 3D, your model of the year first. A photo and a letter are still there</li><li>“Sold!” and “Left to recover” have a new look: the phone inside Oborot’s arrows and a ring made of the parts you sold. Plus a few surprises to come across</li></ul></div></details></div>
+  </div>
+</section>
+<section class="final" id="start" aria-labelledby="start-h" data-final>
+  <div class="final-in">
+    <div class="final-copy">
+      <h2 id="start-h"><span class="l1">Start with your first phone</span> <span class="l2">Oborot does the maths from there</span></h2>
+      <div class="cta-row"><a class="btn btn-primary" data-app href="https://xbaox.github.io/oborot/?s=site-en&amp;lang=en" rel="noopener">Open Oborot</a></div>
+      <div class="contacts">
+        <a class="contact" href="https://t.me/baocreatesapps" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.7 4.3 3.9 10.8c-.9.36-.88 1.64.03 1.96l4.1 1.44 1.6 4.86c.2.6.96.78 1.4.33l2.3-2.33 4.05 2.97c.6.44 1.45.1 1.6-.62l2.6-13.6c.17-.9-.7-1.62-1.55-1.3zM9.2 13.7l8-5.1-6.3 6.3-.3 2.7z" fill="currentColor"/></svg><b>Bao Apps group</b><span>news and updates</span></a>
+        <a class="contact" href="https://t.me/baocreates" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.7 4.3 3.9 10.8c-.9.36-.88 1.64.03 1.96l4.1 1.44 1.6 4.86c.2.6.96.78 1.4.33l2.3-2.33 4.05 2.97c.6.44 1.45.1 1.6-.62l2.6-13.6c.17-.9-.7-1.62-1.55-1.3zM9.2 13.7l8-5.1-6.3 6.3-.3 2.7z" fill="currentColor"/></svg><b>Write to the author</b><span>questions, ideas, bugs</span></a>
+        
+      </div>
+    </div>
+    <div class="final-stage">
+      <div class="slot" data-slot="final"><img class="still" src="../render/hero-en.webp" alt="" width="760" height="1040" loading="lazy" decoding="async"></div>
+      <div class="free-tag free-tag-still" aria-hidden="true"><div class="ft-swing"><i class="ft-string"></i><div class="ft-card"><i class="ft-hole"></i><b>$0</b><span>free</span></div></div></div>
+    </div>
+  </div>
+</section>
+<div class="tail-gap" aria-hidden="true"></div>
+</div>
+<footer class="foot" data-foot data-tone="dark">
+  <div class="wrap foot-in">
+    <a class="foot-word" href="#top" aria-label="Oborot — home" data-word><span aria-hidden="true"><svg class="o" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="170" stroke-linecap="round"><path d="M93.06 507.10 A407.00 407.00 0 0 1 874.65 340.97"/><path d="M906.94 492.90 A407.00 407.00 0 0 1 125.35 659.03"/></g><g fill="currentColor" stroke="currentColor" stroke-width="20" stroke-linejoin="round"><path d="M936.42 486.50 L961.97 198.64 L711.59 304.91 Z"/><path d="M63.58 513.50 L38.03 801.36 L288.41 695.09 Z"/></g></svg>B<svg class="o" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="170" stroke-linecap="round"><path d="M93.06 507.10 A407.00 407.00 0 0 1 874.65 340.97"/><path d="M906.94 492.90 A407.00 407.00 0 0 1 125.35 659.03"/></g><g fill="currentColor" stroke="currentColor" stroke-width="20" stroke-linejoin="round"><path d="M936.42 486.50 L961.97 198.64 L711.59 304.91 Z"/><path d="M63.58 513.50 L38.03 801.36 L288.41 695.09 Z"/></g></svg>R<svg class="o" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="170" stroke-linecap="round"><path d="M93.06 507.10 A407.00 407.00 0 0 1 874.65 340.97"/><path d="M906.94 492.90 A407.00 407.00 0 0 1 125.35 659.03"/></g><g fill="currentColor" stroke="currentColor" stroke-width="20" stroke-linejoin="round"><path d="M936.42 486.50 L961.97 198.64 L711.59 304.91 Z"/><path d="M63.58 513.50 L38.03 801.36 L288.41 695.09 Z"/></g></svg>T</span></a>
+    <p class="foot-line">A tracker for reselling iPhones and other devices</p>
+    <nav class="foot-nav" aria-label="Site"><a href="#deal" class="in-top"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 9.4a7.4 7.4 0 0 1 13-1.6M18.8 4.2v3.9h-3.9M18.8 14.6a7.4 7.4 0 0 1-13 1.6M5.2 19.8v-3.9h3.9"/></svg><span>How it works</span></a><a href="#calc" class="in-top"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="3" width="13" height="18" rx="3"/><path d="M9 7.4h6"/><path stroke-width="2.2" d="M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg><span>Calculator</span></a><a href="#inside" class="in-top"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.8" width="10" height="18.4" rx="2.8"/><path d="M10.7 5.7h2.6"/></svg><span>What’s inside</span></a><a href="#hub" class="in-top"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.2s6.3-5.3 6.3-10.6a6.3 6.3 0 1 0-12.6 0c0 5.3 6.3 10.6 6.3 10.6z"/><circle cx="12" cy="10.6" r="2.3"/></svg><span>Hub</span></a><a href="#video"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.4" y="5" width="17.2" height="14" rx="3.2"/><path d="M10.3 9.2v5.6l4.6-2.8z"/></svg><span>Videos</span></a><a href="#people"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.2" cy="8.6" r="3.1"/><path d="M3.5 19c.5-3 2.8-4.9 5.7-4.9s5.2 1.9 5.7 4.9M15.7 5.8a3.1 3.1 0 0 1 0 5.6M17.8 14.6c1.5.8 2.5 2.3 2.8 4.4"/></svg><span>How many of us</span></a><a href="#words"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.6 4.6h12.8a2.4 2.4 0 0 1 2.4 2.4v7.6a2.4 2.4 0 0 1-2.4 2.4h-5.9L8 20.6V17H5.6a2.4 2.4 0 0 1-2.4-2.4V7a2.4 2.4 0 0 1 2.4-2.4z"/></svg><span>What people write</span></a><a href="#install" class="in-top"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.8v10.4M8.2 10.4l3.8 3.8 3.8-3.8M5 15.6v2.1A2.3 2.3 0 0 0 7.3 20h9.4a2.3 2.3 0 0 0 2.3-2.3v-2.1"/></svg><span>Install</span></a><a href="#faq" class="in-top"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.7"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.9 2.1c-.9.6-1.5 1.1-1.5 2.1"/><path stroke-width="2.2" d="M12 16.8h.01"/></svg><span>Questions</span></a><a href="#news"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3.8l1.9 5 5 1.9-5 1.9-1.9 5-1.9-5-5-1.9 5-1.9zM18.4 15.4v4.4M16.2 17.6h4.4"/></svg><span>What’s new</span></a></nav>
+    <div class="foot-end">
+      <span class="foot-made">© 2026 Bao Apps</span>
+      <a class="foot-ver" href="#news" data-news-version>Version 1.16.0</a>
+      <a class="foot-lang" href="../" hreflang="ru" lang="ru" data-lang><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.7"/><path d="M3.3 12h17.4M12 3.3c2.4 2.5 3.6 5.4 3.6 8.7s-1.2 6.2-3.6 8.7c-2.4-2.5-3.6-5.4-3.6-8.7s1.2-6.2 3.6-8.7z"/></svg><span>Русский</span></a>
+    </div>
+  </div>
+</footer>
+</div>
+</body>
+</html>
